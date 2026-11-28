@@ -1,0 +1,4094 @@
+{
+ "title": "የአበጋዝ ደመቀ ቤተሰብ",
+ "root": {
+  "id": "p001",
+  "name": "አበጋዝ ደመቀ",
+  "children": [
+   {
+    "id": "p002",
+    "name": "ደጋጋ",
+    "children": [
+     {
+      "id": "p003",
+      "name": "አቶ ባሩዳ",
+      "children": []
+     },
+     {
+      "id": "p004",
+      "name": "ወ/ሮ በላይነሽ",
+      "children": []
+     },
+     {
+      "id": "p005",
+      "name": "ወ/ሮ ፈለቃ",
+      "uncertain_reading": true,
+      "children": []
+     },
+     {
+      "id": "p006",
+      "name": "ቱሬ",
+      "children": [
+       {
+        "id": "p007",
+        "name": "ሰበሲ ቱሬ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p008",
+        "name": "ሮባ ቱሬ",
+        "children": [
+         {
+          "id": "p009",
+          "name": "ጌቱ ሮባ",
+          "children": []
+         },
+         {
+          "id": "p010",
+          "name": "ታደሰ ሮባ",
+          "children": [
+           {
+            "id": "p011",
+            "name": "ሮባ ታደሰ ሮባ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p012",
+          "name": "ካሣች ሮባ",
+          "children": []
+         },
+         {
+          "id": "p013",
+          "name": "አሥራት ሮባ",
+          "children": [
+           {
+            "id": "p014",
+            "name": "ሱራፌል አስራት",
+            "children": []
+           },
+           {
+            "id": "p015",
+            "name": "ኪሩቤል አስራት",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p016",
+        "name": "ሠናይት ቱሬ",
+        "children": [
+         {
+          "id": "p017",
+          "name": "ወ/ሮ አሠለፈች ሠማኝ",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p018",
+            "name": "ዓለማየሁ",
+            "children": []
+           },
+           {
+            "id": "p019",
+            "name": "ዓለምፀሐይ",
+            "children": []
+           },
+           {
+            "id": "p020",
+            "name": "ገነት",
+            "children": []
+           },
+           {
+            "id": "p021",
+            "name": "ጤና",
+            "children": []
+           },
+           {
+            "id": "p022",
+            "name": "ሚሚሽ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p023",
+          "name": "አቶ ሰብስቤ",
+          "children": [
+           {
+            "id": "p024",
+            "name": "ዓለም",
+            "children": []
+           },
+           {
+            "id": "p025",
+            "name": "ሄኖክ",
+            "children": []
+           },
+           {
+            "id": "p026",
+            "name": "ጋድ",
+            "children": []
+           },
+           {
+            "id": "p027",
+            "name": "ዮናታን",
+            "children": []
+           },
+           {
+            "id": "p028",
+            "name": "ሚኪያስ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p029",
+          "name": "ወ/ሮ አበበች",
+          "children": [
+           {
+            "id": "p030",
+            "name": "አለምዘውድ",
+            "children": []
+           },
+           {
+            "id": "p031",
+            "name": "ሜሮን",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p032",
+        "name": "አቶ በቀለ ቱሬ",
+        "children": [
+         {
+          "id": "p033",
+          "name": "መንግሥቱ በቀለ",
+          "children": [
+           {
+            "id": "p034",
+            "name": "አያሣለ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p035",
+            "name": "ሰለሞን",
+            "children": []
+           },
+           {
+            "id": "p036",
+            "name": "ደነቀ",
+            "children": []
+           },
+           {
+            "id": "p037",
+            "name": "ልደት",
+            "children": []
+           },
+           {
+            "id": "p038",
+            "name": "አለምፀሐይ",
+            "children": []
+           },
+           {
+            "id": "p039",
+            "name": "ሮማን",
+            "children": []
+           },
+           {
+            "id": "p040",
+            "name": "መሣይ",
+            "children": []
+           },
+           {
+            "id": "p041",
+            "name": "ተስፋ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p042",
+          "name": "አፈወርቅ",
+          "children": []
+         },
+         {
+          "id": "p043",
+          "name": "አክሊሉ በቀለ",
+          "children": []
+         },
+         {
+          "id": "p044",
+          "name": "አንዳለ በቀለ",
+          "children": [
+           {
+            "id": "p045",
+            "name": "ወ/ት ዓለም",
+            "children": []
+           },
+           {
+            "id": "p046",
+            "name": "ማህሌት",
+            "children": []
+           },
+           {
+            "id": "p047",
+            "name": "አቶ ሣሙኤል እንዳለ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p048",
+      "name": "ጡጋ",
+      "children": [
+       {
+        "id": "p049",
+        "name": "አዳነች ጡጋ",
+        "children": []
+       },
+       {
+        "id": "p050",
+        "name": "ደጀኔ ጡጋ",
+        "children": []
+       },
+       {
+        "id": "p051",
+        "name": "አድማሱ ጡጋ",
+        "children": []
+       },
+       {
+        "id": "p052",
+        "name": "ሠይፉ ጡጋ",
+        "children": [
+         {
+          "id": "p053",
+          "name": "ቤዛ ሠይፉ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p054",
+        "name": "አቶ ገላን ጡጋ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p055",
+        "name": "ወ/ሮ ደብርሽ ወርቅ ጡጋ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p056",
+          "name": "ወ/ት ሠላማዊት ሥዩም",
+          "children": []
+         },
+         {
+          "id": "p057",
+          "name": "ኤልሣቤት",
+          "children": []
+         },
+         {
+          "id": "p058",
+          "name": "አሸናፊ",
+          "children": []
+         },
+         {
+          "id": "p059",
+          "name": "ሂሩት",
+          "children": []
+         },
+         {
+          "id": "p060",
+          "name": "እንዳሻው ሥዩም",
+          "children": [
+           {
+            "id": "p061",
+            "name": "ዮናታን",
+            "children": []
+           },
+           {
+            "id": "p062",
+            "name": "ግሎሪያ",
+            "children": []
+           },
+           {
+            "id": "p063",
+            "name": "መልአክ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p064",
+          "name": "እመቤት",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p065",
+        "name": "አቶ ግርማ",
+        "children": [
+         {
+          "id": "p066",
+          "name": "ብሩክ",
+          "children": []
+         },
+         {
+          "id": "p067",
+          "name": "ዘሪሁን",
+          "children": []
+         },
+         {
+          "id": "p068",
+          "name": "ሄኖክ",
+          "children": []
+         },
+         {
+          "id": "p069",
+          "name": "ራሄል",
+          "children": []
+         },
+         {
+          "id": "p070",
+          "name": "ሚኪያስ",
+          "children": []
+         },
+         {
+          "id": "p071",
+          "name": "አበባ ግርማ",
+          "children": []
+         },
+         {
+          "id": "p072",
+          "name": "መስከረም",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p073",
+        "name": "ወ/ሮ ጠጅቱ ጡጋ",
+        "children": [
+         {
+          "id": "p074",
+          "name": "ክብርነሽ ዘለቀ",
+          "children": []
+         },
+         {
+          "id": "p075",
+          "name": "ወ/ሮ አለምገና ዘለቀ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p076",
+        "name": "አቶ ግዛው ጡጋ",
+        "children": [
+         {
+          "id": "p077",
+          "name": "አቶ አበራ ግዛው",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p078",
+      "name": "ዋቅቶላ",
+      "children": [
+       {
+        "id": "p079",
+        "name": "ቱጂ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p080",
+        "name": "ሞላ",
+        "children": []
+       },
+       {
+        "id": "p081",
+        "name": "ፈይሣ",
+        "children": [
+         {
+          "id": "p082",
+          "name": "ቅድስት",
+          "children": []
+         },
+         {
+          "id": "p083",
+          "name": "ስንዱ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p084",
+          "name": "ኮከብ",
+          "children": []
+         },
+         {
+          "id": "p085",
+          "name": "ዓለም",
+          "children": []
+         },
+         {
+          "id": "p086",
+          "name": "አበበ ፈይሣ",
+          "children": [
+           {
+            "id": "p087",
+            "name": "አበዩ አበበ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p088",
+          "name": "ንጉሤ ፈይሣ",
+          "children": []
+         },
+         {
+          "id": "p089",
+          "name": "ጌታቸው ፈይሣ",
+          "children": []
+         },
+         {
+          "id": "p090",
+          "name": "አቶ ተስፋዬ ፈይሣ",
+          "children": [
+           {
+            "id": "p091",
+            "name": "ሚጣ ተስፋዬ",
+            "children": []
+           },
+           {
+            "id": "p092",
+            "name": "አቡሽ ተስፋዬ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p093",
+        "name": "ሥዩም",
+        "children": [
+         {
+          "id": "p094",
+          "name": "ገነት",
+          "children": []
+         },
+         {
+          "id": "p095",
+          "name": "ዮሴፍ",
+          "children": []
+         },
+         {
+          "id": "p096",
+          "name": "ዘነበወርቅ",
+          "children": []
+         },
+         {
+          "id": "p097",
+          "name": "ራሄል",
+          "children": []
+         },
+         {
+          "id": "p098",
+          "name": "ሄለን",
+          "children": []
+         },
+         {
+          "id": "p099",
+          "name": "ማርታ",
+          "children": []
+         },
+         {
+          "id": "p100",
+          "name": "መቅደስ",
+          "children": [
+           {
+            "id": "p101",
+            "name": "ኖህ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p102",
+          "name": "ፍቅርተ",
+          "children": [
+           {
+            "id": "p103",
+            "name": "ሚኪያስ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p104",
+          "name": "ወንድወሰን",
+          "children": [
+           {
+            "id": "p105",
+            "name": "ብሩክ",
+            "children": []
+           },
+           {
+            "id": "p106",
+            "name": "ናትናኤል",
+            "children": []
+           },
+           {
+            "id": "p107",
+            "name": "ወንድወሰን",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p108",
+        "name": "አቶ ፍቅሩ",
+        "children": [
+         {
+          "id": "p109",
+          "name": "ሂሩት",
+          "children": []
+         },
+         {
+          "id": "p110",
+          "name": "ዮሴፍ",
+          "children": []
+         },
+         {
+          "id": "p111",
+          "name": "አቶ ጌታቸው",
+          "children": []
+         },
+         {
+          "id": "p112",
+          "name": "ወ/ት ጥሩወርቅ",
+          "children": []
+         },
+         {
+          "id": "p113",
+          "name": "ወ/ሮ ብርቱካን ፍቅሩ",
+          "children": []
+         },
+         {
+          "id": "p114",
+          "name": "ወ/ት አስቴር ፍቅሩ",
+          "children": []
+         },
+         {
+          "id": "p115",
+          "name": "ወ/ሮ ገነት ፍቅሩ",
+          "children": [
+           {
+            "id": "p116",
+            "name": "ሜላት",
+            "children": []
+           },
+           {
+            "id": "p117",
+            "name": "ቤተልሄም",
+            "children": []
+           },
+           {
+            "id": "p118",
+            "name": "ሚካኤል",
+            "children": []
+           },
+           {
+            "id": "p119",
+            "name": "ኤፍሬም",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p120",
+          "name": "ሲሳይ",
+          "children": []
+         },
+         {
+          "id": "p121",
+          "name": "አቶ ሰለሞን",
+          "children": [
+           {
+            "id": "p122",
+            "name": "ፋኑኤል",
+            "children": []
+           },
+           {
+            "id": "p123",
+            "name": "እስጢፋኖስ",
+            "children": []
+           },
+           {
+            "id": "p124",
+            "name": "ዮናስ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p125",
+          "name": "ወ/ሮ ማስረሻ",
+          "children": [
+           {
+            "id": "p126",
+            "name": "አቶ ያሬድ",
+            "children": []
+           },
+           {
+            "id": "p127",
+            "name": "ሠላማዊት",
+            "children": []
+           },
+           {
+            "id": "p128",
+            "name": "ዜና",
+            "children": []
+           },
+           {
+            "id": "p129",
+            "name": "ወንጌል",
+            "children": []
+           },
+           {
+            "id": "p130",
+            "name": "ፋሲል",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p131",
+        "name": "ደንበፍቱ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p132",
+          "name": "ወ/ሮ ንጋቱ ከፈኒ",
+          "children": []
+         },
+         {
+          "id": "p133",
+          "name": "ፋናዬ ከፈኒ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p134",
+        "name": "ስለሺ",
+        "children": [
+         {
+          "id": "p135",
+          "name": "ተክሉ",
+          "children": []
+         },
+         {
+          "id": "p136",
+          "name": "ቤቲ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p137",
+          "name": "አዜብ",
+          "children": []
+         },
+         {
+          "id": "p138",
+          "name": "ዳዊት",
+          "children": []
+         },
+         {
+          "id": "p139",
+          "name": "ሣሙኤል",
+          "children": [
+           {
+            "id": "p140",
+            "name": "ምሥጢረ",
+            "children": []
+           },
+           {
+            "id": "p141",
+            "name": "ዳግማዊ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p142",
+          "name": "ወ/ሮ እሌኒ ታደሰ",
+          "children": [
+           {
+            "id": "p143",
+            "name": "ጳውሎስ ዳዊት",
+            "children": []
+           },
+           {
+            "id": "p144",
+            "name": "ቢኒያም ዳዊት",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p145",
+          "name": "አቶ መስፍን ታደሰ",
+          "children": [
+           {
+            "id": "p146",
+            "name": "እመቤት",
+            "children": []
+           },
+           {
+            "id": "p147",
+            "name": "እየሩሳሌም",
+            "children": []
+           },
+           {
+            "id": "p148",
+            "name": "ቤተልሄም",
+            "children": []
+           },
+           {
+            "id": "p149",
+            "name": "ሜሪ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p150",
+          "name": "ወ/ሮ አልማዝ ታደሰ",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p151",
+            "name": "መላኩ ጥላሁን",
+            "children": []
+           },
+           {
+            "id": "p152",
+            "name": "አቡዬ ጥላሁን",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p153",
+          "name": "ያዕቆብ ታደሰ",
+          "children": [
+           {
+            "id": "p154",
+            "name": "ወ/ት ርብቃ",
+            "children": []
+           },
+           {
+            "id": "p155",
+            "name": "አቶ ዮሴፍ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p156",
+          "name": "አቶ ይሥሐቅ ታደሰ",
+          "children": [
+           {
+            "id": "p157",
+            "name": "ሣራ ይሥሐቅ",
+            "children": [
+             {
+              "id": "p158",
+              "name": "ሠናይት",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p159",
+        "name": "ወ/ሮ ብሪቱ",
+        "children": [
+         {
+          "id": "p160",
+          "name": "አቶ አየለ ጉርሙ",
+          "children": []
+         },
+         {
+          "id": "p161",
+          "name": "ዕጌ ጉርሙ",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p162",
+            "name": "ኤልሣ ግርማ",
+            "children": []
+           },
+           {
+            "id": "p163",
+            "name": "ተስፋልደት ግርማ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p164",
+          "name": "ወ/ሮ ተዋበች ጉርሙ",
+          "children": [
+           {
+            "id": "p165",
+            "name": "ሸብሬ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p166",
+            "name": "የወርቁሃ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p167",
+            "name": "ሙሉአለም",
+            "children": []
+           },
+           {
+            "id": "p168",
+            "name": "ታየች",
+            "children": []
+           },
+           {
+            "id": "p169",
+            "name": "ኢፍሬም",
+            "children": []
+           },
+           {
+            "id": "p170",
+            "name": "ኤርሚያስ",
+            "children": []
+           },
+           {
+            "id": "p171",
+            "name": "ሊናት",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p172",
+            "name": "ገነት",
+            "note": "underlined on the chart, marking her as the parent of the next ring",
+            "children": [
+             {
+              "id": "p173",
+              "name": "ሶሊኒ ኃይሌ",
+              "uncertain_reading": true,
+              "children": []
+             },
+             {
+              "id": "p174",
+              "name": "ናሆም ኃይሌ",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "p175",
+          "name": "አቶ ስሜ ጉርሙ",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p176",
+            "name": "ምሥራት",
+            "note": "underlined on the chart, marking her as the parent of the next ring",
+            "children": [
+             {
+              "id": "p177",
+              "name": "ሻሎም",
+              "children": []
+             },
+             {
+              "id": "p178",
+              "name": "ናሆም",
+              "children": []
+             },
+             {
+              "id": "p179",
+              "name": "ዘሚካኤል",
+              "children": []
+             },
+             {
+              "id": "p180",
+              "name": "ፀጋዬ",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "p181",
+            "name": "ዳንኤል",
+            "children": []
+           },
+           {
+            "id": "p182",
+            "name": "መላኩ",
+            "children": []
+           },
+           {
+            "id": "p183",
+            "name": "አበባው",
+            "children": []
+           },
+           {
+            "id": "p184",
+            "name": "ያሬድ",
+            "children": []
+           },
+           {
+            "id": "p185",
+            "name": "ዮናታን",
+            "children": []
+           },
+           {
+            "id": "p186",
+            "name": "ሠብለ",
+            "children": []
+           },
+           {
+            "id": "p187",
+            "name": "ቢኒያም",
+            "children": []
+           },
+           {
+            "id": "p188",
+            "name": "ሃና",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p189",
+        "name": "አቶ አስፋው",
+        "children": [
+         {
+          "id": "p190",
+          "name": "አቶ ፍቃዱ",
+          "children": []
+         },
+         {
+          "id": "p191",
+          "name": "አሠለፈች",
+          "children": [
+           {
+            "id": "p192",
+            "name": "መሠረት",
+            "children": []
+           },
+           {
+            "id": "p193",
+            "name": "ገነት",
+            "children": []
+           },
+           {
+            "id": "p194",
+            "name": "ያሬድ",
+            "children": []
+           },
+           {
+            "id": "p195",
+            "name": "ምኒሊክ",
+            "children": []
+           },
+           {
+            "id": "p196",
+            "name": "ሰንታየሁ",
+            "children": []
+           },
+           {
+            "id": "p197",
+            "name": "እመቤት",
+            "children": []
+           },
+           {
+            "id": "p198",
+            "name": "ከብነሽ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p199",
+          "name": "ወ/ሮ አበራሽ",
+          "children": [
+           {
+            "id": "p200",
+            "name": "አቶ ጌቱ ሞላ",
+            "children": [
+             {
+              "id": "p201",
+              "name": "ናትናኤል",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "p202",
+            "name": "ንጉሴ",
+            "children": []
+           },
+           {
+            "id": "p203",
+            "name": "መሠሉ ሞላ",
+            "children": []
+           },
+           {
+            "id": "p204",
+            "name": "ወ/ሮ በላይነሽ ዱሜሳ",
+            "children": [
+             {
+              "id": "p205",
+              "name": "ትዕግሥት",
+              "children": []
+             },
+             {
+              "id": "p206",
+              "name": "ዳዊት",
+              "children": []
+             },
+             {
+              "id": "p207",
+              "name": "ሃብታሙ",
+              "children": []
+             },
+             {
+              "id": "p208",
+              "name": "ዮሴፍ",
+              "children": []
+             },
+             {
+              "id": "p209",
+              "name": "ሜሮን",
+              "children": []
+             },
+             {
+              "id": "p210",
+              "name": "ሃና",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p211",
+      "name": "ዋቅጅራ",
+      "children": [
+       {
+        "id": "p212",
+        "name": "ወ/ሮ ብዙነሽ ዋቅጅራ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p213",
+          "name": "አቶ ወጂ",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p214",
+            "name": "አቶ አክሊሉ",
+            "children": []
+           },
+           {
+            "id": "p215",
+            "name": "አቶ እስራኤል",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p216",
+          "name": "ወ/ሮ በቀለች",
+          "children": [
+           {
+            "id": "p217",
+            "name": "አቶ በለጠ",
+            "children": []
+           },
+           {
+            "id": "p218",
+            "name": "ትዕግሥት ገነት",
+            "children": []
+           },
+           {
+            "id": "p219",
+            "name": "ወ/ሮ መቅደስ ጉርሙ",
+            "children": [
+             {
+              "id": "p220",
+              "name": "ኤፍራታ",
+              "children": []
+             },
+             {
+              "id": "p221",
+              "name": "አሥራት",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "p222",
+            "name": "ወ/ሮ የኔነሽ",
+            "children": []
+           },
+           {
+            "id": "p223",
+            "name": "አቶ ሙሉጌታ ጉርሙ",
+            "children": []
+           },
+           {
+            "id": "p224",
+            "name": "ወ/ሮ አዲስ ጉርሙ",
+            "children": [
+             {
+              "id": "p225",
+              "name": "ደረጀ",
+              "children": []
+             },
+             {
+              "id": "p226",
+              "name": "ዮሐንስ",
+              "children": []
+             },
+             {
+              "id": "p227",
+              "name": "ሰላማዊት",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "p228",
+            "name": "አቶ አበበ ጉርሙ",
+            "children": [
+             {
+              "id": "p229",
+              "name": "ኤሊያስ",
+              "children": []
+             },
+             {
+              "id": "p230",
+              "name": "ኑኑ",
+              "children": []
+             },
+             {
+              "id": "p231",
+              "name": "ቅዱስ",
+              "children": []
+             },
+             {
+              "id": "p232",
+              "name": "አይዳ",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p233",
+      "name": "ታቦር",
+      "children": [
+       {
+        "id": "p234",
+        "name": "አብርሃም",
+        "children": []
+       },
+       {
+        "id": "p235",
+        "name": "ወ/ሮ ትንኔ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p236",
+        "name": "ተድላ",
+        "children": []
+       },
+       {
+        "id": "p237",
+        "name": "አቶ ሙሉጌታ",
+        "children": []
+       },
+       {
+        "id": "p238",
+        "name": "ወ/ሮ አስቴር",
+        "children": [
+         {
+          "id": "p239",
+          "name": "በእምላክ ታደሰ",
+          "children": []
+         },
+         {
+          "id": "p240",
+          "name": "ፀጋ ማርያም ታደሰ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p241",
+        "name": "ወ/ሮ ዘርትሁን",
+        "children": [
+         {
+          "id": "p242",
+          "name": "ያዕቆብ ገዛሀኝ",
+          "children": []
+         },
+         {
+          "id": "p243",
+          "name": "ወ/ት መውደድ ገዛሀኝ",
+          "children": []
+         },
+         {
+          "id": "p244",
+          "name": "ማህሌት ገዛሀኝ",
+          "children": []
+         },
+         {
+          "id": "p245",
+          "name": "ቤተልሄም ገዛሀኝ",
+          "children": []
+         },
+         {
+          "id": "p246",
+          "name": "ኢዮብ ገዛሀኝ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p247",
+        "name": "ወ/ሮ ፀሐይ",
+        "children": [
+         {
+          "id": "p248",
+          "name": "አቤንኤዘር ታደሰ",
+          "children": []
+         },
+         {
+          "id": "p249",
+          "name": "የአብ ፀጋ ታደሰ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p250",
+        "name": "አቶ ስሜ",
+        "children": [
+         {
+          "id": "p251",
+          "name": "ጴጥሮስ",
+          "children": []
+         },
+         {
+          "id": "p252",
+          "name": "እየሩሳሌም",
+          "children": []
+         },
+         {
+          "id": "p253",
+          "name": "በረከት",
+          "children": []
+         },
+         {
+          "id": "p254",
+          "name": "ቅድስት",
+          "children": []
+         },
+         {
+          "id": "p255",
+          "name": "ሣራ",
+          "children": []
+         },
+         {
+          "id": "p256",
+          "name": "ሊዲያ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p257",
+        "name": "ወ/ሮ ዓይናለም",
+        "children": [
+         {
+          "id": "p258",
+          "name": "ደመቀ",
+          "children": []
+         },
+         {
+          "id": "p259",
+          "name": "በዳሶ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p260",
+          "name": "ወ/ሮ ኤልሣ",
+          "children": []
+         },
+         {
+          "id": "p261",
+          "name": "ጌታቸው",
+          "children": []
+         },
+         {
+          "id": "p262",
+          "name": "ተስፋዬ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p263",
+        "name": "አቶ ታደሰ",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "p264",
+      "name": "ወ/ሮ እርጎፍቱ",
+      "children": [
+       {
+        "id": "p265",
+        "name": "ወ/ሮ በቀለች ዋኬኔ",
+        "children": [
+         {
+          "id": "p266",
+          "name": "አበነህ",
+          "children": []
+         },
+         {
+          "id": "p267",
+          "name": "ደጀኔ",
+          "children": []
+         },
+         {
+          "id": "p268",
+          "name": "ወ/ሮ ፋንቱ",
+          "children": []
+         },
+         {
+          "id": "p269",
+          "name": "ወርቁ",
+          "children": []
+         },
+         {
+          "id": "p270",
+          "name": "ታደሰ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p271",
+        "name": "አቶ ኃይሌ ዋኬኔ",
+        "children": [
+         {
+          "id": "p272",
+          "name": "ተካ",
+          "children": [
+           {
+            "id": "p273",
+            "name": "እመቤት",
+            "children": []
+           },
+           {
+            "id": "p274",
+            "name": "ሠላማዊት",
+            "children": []
+           },
+           {
+            "id": "p275",
+            "name": "ብርሃኔ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p276",
+          "name": "እታፈራሁ",
+          "children": []
+         },
+         {
+          "id": "p277",
+          "name": "ሀብታሙ",
+          "children": []
+         },
+         {
+          "id": "p278",
+          "name": "ጥላሁን",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p279",
+        "name": "አቶ ሚካ ዋኬኔ",
+        "children": [
+         {
+          "id": "p280",
+          "name": "ወንድሙ",
+          "children": []
+         },
+         {
+          "id": "p281",
+          "name": "ወ/ሮ ሙሉ",
+          "children": []
+         },
+         {
+          "id": "p282",
+          "name": "ወ/ሮ ካሱ",
+          "children": []
+         },
+         {
+          "id": "p283",
+          "name": "ወ/ሮ ሚ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p284",
+          "name": "ወ/ሮ ፅጉ",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p285",
+    "name": "ወ/ሮ ሸዋ",
+    "children": [
+     {
+      "id": "p286",
+      "name": "አብዱብ",
+      "children": [
+       {
+        "id": "p287",
+        "name": "ግዛው",
+        "children": [
+         {
+          "id": "p288",
+          "name": "ሰላማዊት",
+          "children": []
+         },
+         {
+          "id": "p289",
+          "name": "አብርሃም",
+          "children": []
+         },
+         {
+          "id": "p290",
+          "name": "ሱራፌል",
+          "children": []
+         },
+         {
+          "id": "p291",
+          "name": "ማንጠግቦሽ",
+          "children": []
+         },
+         {
+          "id": "p292",
+          "name": "ታምራት",
+          "children": []
+         },
+         {
+          "id": "p293",
+          "name": "ታደሠ",
+          "children": []
+         },
+         {
+          "id": "p294",
+          "name": "ተስፋዬ",
+          "children": []
+         },
+         {
+          "id": "p295",
+          "name": "ፀዳለ",
+          "children": []
+         },
+         {
+          "id": "p296",
+          "name": "ፍቅርተ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p297",
+        "name": "ጀንበሩ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p298",
+          "name": "አክሊሉ",
+          "children": []
+         },
+         {
+          "id": "p299",
+          "name": "ወንድሙ",
+          "children": []
+         },
+         {
+          "id": "p300",
+          "name": "ሠናይት",
+          "children": []
+         },
+         {
+          "id": "p301",
+          "name": "ሂሩት",
+          "children": []
+         },
+         {
+          "id": "p302",
+          "name": "አሌኒ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p303",
+          "name": "ጥላሁን",
+          "children": []
+         },
+         {
+          "id": "p304",
+          "name": "ወ/ሮ እልፍነሽ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p305",
+        "name": "ወ/ሮ በሻ",
+        "children": [
+         {
+          "id": "p306",
+          "name": "ሄኖክ",
+          "children": []
+         },
+         {
+          "id": "p307",
+          "name": "ማሞ",
+          "children": []
+         },
+         {
+          "id": "p308",
+          "name": "አስራት",
+          "children": []
+         },
+         {
+          "id": "p309",
+          "name": "ጠጂቱ",
+          "children": []
+         },
+         {
+          "id": "p310",
+          "name": "ወ/ሮ አባይነሽ አድነው",
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p311",
+    "name": "ባዩበ",
+    "uncertain_reading": true,
+    "children": [
+     {
+      "id": "p312",
+      "name": "ጉቺ",
+      "children": []
+     },
+     {
+      "id": "p313",
+      "name": "እታቱ",
+      "uncertain_reading": true,
+      "children": [
+       {
+        "id": "p314",
+        "name": "መንክር ደምሴ",
+        "note": "chart box sits under the ጉቺ / እታቱ box; parent is one of them",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "p315",
+      "name": "ወ/ሮ ሁሉጌ",
+      "children": [
+       {
+        "id": "p316",
+        "name": "ፈለቀች",
+        "children": [
+         {
+          "id": "p317",
+          "name": "ዓለማየሁ",
+          "note": "may belong to መንክር ደምሴ; the box sits on the boundary",
+          "children": []
+         },
+         {
+          "id": "p318",
+          "name": "ወ/ሮ ደስታ ደበሌ",
+          "children": [
+           {
+            "id": "p319",
+            "name": "ዳንኤል",
+            "children": []
+           },
+           {
+            "id": "p320",
+            "name": "ሣሙኤል",
+            "children": []
+           },
+           {
+            "id": "p321",
+            "name": "ሠለሞን",
+            "children": []
+           },
+           {
+            "id": "p322",
+            "name": "ዮዲት",
+            "children": []
+           },
+           {
+            "id": "p323",
+            "name": "ዮናስ",
+            "children": []
+           },
+           {
+            "id": "p324",
+            "name": "አዜብ",
+            "children": []
+           },
+           {
+            "id": "p325",
+            "name": "ሚጣ",
+            "children": []
+           },
+           {
+            "id": "p326",
+            "name": "ሄኖክ",
+            "children": []
+           },
+           {
+            "id": "p327",
+            "name": "ሠላም",
+            "children": []
+           },
+           {
+            "id": "p328",
+            "name": "ክፍሌ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p329",
+        "name": "ወለተየስ",
+        "children": [
+         {
+          "id": "p330",
+          "name": "ጤናዬ ጦኔ",
+          "children": []
+         },
+         {
+          "id": "p331",
+          "name": "ኩሉአገርሽ ጦኔ",
+          "children": []
+         },
+         {
+          "id": "p332",
+          "name": "ብሪቱ",
+          "children": []
+         },
+         {
+          "id": "p333",
+          "name": "ዘሪነሽ",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p334",
+        "name": "ወ/ሮ ዘነበች",
+        "children": [
+         {
+          "id": "p335",
+          "name": "በጋሰ",
+          "uncertain_reading": true,
+          "note": "the chart groups these seven names with a bracket labeled ዓለማየሁ, probably their father",
+          "children": []
+         },
+         {
+          "id": "p336",
+          "name": "ዘነበ",
+          "children": []
+         },
+         {
+          "id": "p337",
+          "name": "ፍቅርተ",
+          "children": []
+         },
+         {
+          "id": "p338",
+          "name": "ክብረ",
+          "children": []
+         },
+         {
+          "id": "p339",
+          "name": "ወሰን",
+          "children": []
+         },
+         {
+          "id": "p340",
+          "name": "ፍቅሩ",
+          "children": []
+         },
+         {
+          "id": "p341",
+          "name": "ገላላት",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p342",
+        "name": "መምሬ ተክለየስ",
+        "children": [
+         {
+          "id": "p343",
+          "name": "ይትባረክ",
+          "children": []
+         },
+         {
+          "id": "p344",
+          "name": "ተድላ",
+          "children": []
+         },
+         {
+          "id": "p345",
+          "name": "ሰላም",
+          "children": []
+         },
+         {
+          "id": "p346",
+          "name": "ዓይናለም",
+          "children": []
+         },
+         {
+          "id": "p347",
+          "name": "ገላላት",
+          "children": []
+         },
+         {
+          "id": "p348",
+          "name": "ካሣሁን",
+          "children": []
+         },
+         {
+          "id": "p349",
+          "name": "ፍሬሠንበት",
+          "children": []
+         },
+         {
+          "id": "p350",
+          "name": "አብርሃም",
+          "children": []
+         },
+         {
+          "id": "p351",
+          "name": "ክፍሌ",
+          "children": []
+         },
+         {
+          "id": "p352",
+          "name": "ታምራት",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p353",
+        "name": "መምሬ ሀ/መስቀል አብሠራ",
+        "children": [
+         {
+          "id": "p354",
+          "name": "ሐረገወይን",
+          "children": [
+           {
+            "id": "p355",
+            "name": "ኢፍሬም",
+            "children": []
+           },
+           {
+            "id": "p356",
+            "name": "ሠላማዊት",
+            "children": []
+           },
+           {
+            "id": "p357",
+            "name": "ነፃነት",
+            "children": []
+           },
+           {
+            "id": "p358",
+            "name": "ሻውል",
+            "children": []
+           },
+           {
+            "id": "p359",
+            "name": "ዳዊት",
+            "children": []
+           },
+           {
+            "id": "p360",
+            "name": "ትዕግሥት",
+            "children": []
+           },
+           {
+            "id": "p361",
+            "name": "ሚጣ",
+            "children": []
+           },
+           {
+            "id": "p362",
+            "name": "ዮዲት",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p363",
+          "name": "አሸቱ",
+          "children": [
+           {
+            "id": "p364",
+            "name": "የትምወርቅ",
+            "children": []
+           },
+           {
+            "id": "p365",
+            "name": "መኮንን",
+            "children": []
+           },
+           {
+            "id": "p366",
+            "name": "አቻምየለሽ",
+            "children": []
+           },
+           {
+            "id": "p367",
+            "name": "ፀጋዬ",
+            "children": []
+           },
+           {
+            "id": "p368",
+            "name": "ዕጌ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p369",
+            "name": "ሞላኩ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p370",
+            "name": "ኃይሉ",
+            "children": []
+           },
+           {
+            "id": "p371",
+            "name": "በልዩ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p372",
+          "name": "ወ/ሮ ፀዳለ",
+          "children": [
+           {
+            "id": "p373",
+            "name": "ታደሰ",
+            "children": []
+           },
+           {
+            "id": "p374",
+            "name": "ጌታ",
+            "children": []
+           },
+           {
+            "id": "p375",
+            "name": "ተስፋዬ",
+            "children": []
+           },
+           {
+            "id": "p376",
+            "name": "የትናየት",
+            "children": []
+           },
+           {
+            "id": "p377",
+            "name": "መቅደስ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p378",
+          "name": "ጥላሁን",
+          "children": [
+           {
+            "id": "p379",
+            "name": "ጌታሁን",
+            "note": "underlined on the chart, marking him as the parent of the next ring",
+            "children": [
+             {
+              "id": "p380",
+              "name": "ሚሊዮን",
+              "children": []
+             },
+             {
+              "id": "p381",
+              "name": "ቅዱስ",
+              "children": []
+             },
+             {
+              "id": "p382",
+              "name": "ዘሩባቤል",
+              "children": []
+             }
+            ]
+           },
+           {
+            "id": "p383",
+            "name": "ኤልዛቤጥ",
+            "children": []
+           },
+           {
+            "id": "p384",
+            "name": "ፍጹም",
+            "children": []
+           },
+           {
+            "id": "p385",
+            "name": "አዜብ",
+            "children": []
+           },
+           {
+            "id": "p386",
+            "name": "ብርክታዊት",
+            "children": []
+           },
+           {
+            "id": "p387",
+            "name": "ደጆ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p388",
+            "name": "እሌኒ",
+            "children": []
+           },
+           {
+            "id": "p389",
+            "name": "ኃይሉ",
+            "children": []
+           },
+           {
+            "id": "p390",
+            "name": "ተዘራ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p391",
+      "name": "ወ/ሮ ሜቲ",
+      "children": [
+       {
+        "id": "p392",
+        "name": "ተስፋ ሊማ",
+        "children": [
+         {
+          "id": "p393",
+          "name": "ሽታዬ",
+          "children": []
+         },
+         {
+          "id": "p394",
+          "name": "ይርጋዓለም",
+          "children": [
+           {
+            "id": "p395",
+            "name": "የማነ",
+            "children": []
+           },
+           {
+            "id": "p396",
+            "name": "ፀሐይ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p397",
+      "name": "ሻይ",
+      "children": [
+       {
+        "id": "p398",
+        "name": "ዓለሙ",
+        "children": [
+         {
+          "id": "p399",
+          "name": "ወ/ሮ ገነት",
+          "note": "may belong to ተስፋ ሊማ; the box sits on the boundary",
+          "children": [
+           {
+            "id": "p400",
+            "name": "ተሾመ",
+            "children": []
+           },
+           {
+            "id": "p401",
+            "name": "ሃና",
+            "children": []
+           },
+           {
+            "id": "p402",
+            "name": "ኃይሉ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p403",
+          "name": "ማስረሻ",
+          "children": [
+           {
+            "id": "p404",
+            "name": "ሳሙኤል",
+            "children": []
+           },
+           {
+            "id": "p405",
+            "name": "ኤርምያስ",
+            "children": []
+           },
+           {
+            "id": "p406",
+            "name": "ሰናይት",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p407",
+          "name": "ካሣሁን",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p408",
+        "name": "አበበች",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "p409",
+      "name": "አብደቶ",
+      "children": [
+       {
+        "id": "p410",
+        "name": "ወሰኑ",
+        "children": []
+       },
+       {
+        "id": "p411",
+        "name": "ማረግነሽ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p412",
+        "name": "ዶ/ር ሰንታየሁ አብደቶ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p413",
+        "name": "ደርሰማ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p414",
+          "name": "ቅድስት",
+          "children": []
+         },
+         {
+          "id": "p415",
+          "name": "ኢዮኤል",
+          "children": []
+         },
+         {
+          "id": "p416",
+          "name": "ዮናስ",
+          "children": []
+         },
+         {
+          "id": "p417",
+          "name": "ዳንኤል",
+          "children": []
+         },
+         {
+          "id": "p418",
+          "name": "ሠላማዊት",
+          "children": []
+         },
+         {
+          "id": "p419",
+          "name": "ሳምሶን",
+          "children": []
+         },
+         {
+          "id": "p420",
+          "name": "ሚሊዮን",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p421",
+        "name": "ብርሌጋ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p422",
+          "name": "ክፍሌ ጉራራ",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p423",
+      "name": "ሊባቦ",
+      "children": [
+       {
+        "id": "p424",
+        "name": "ከፈኒ",
+        "children": [
+         {
+          "id": "p425",
+          "name": "አዳነች",
+          "children": [
+           {
+            "id": "p426",
+            "name": "ግርማ",
+            "children": []
+           },
+           {
+            "id": "p427",
+            "name": "አብርሃም",
+            "children": []
+           },
+           {
+            "id": "p428",
+            "name": "ኤርሚያስ",
+            "children": []
+           },
+           {
+            "id": "p429",
+            "name": "ተስፋነሽ",
+            "children": []
+           },
+           {
+            "id": "p430",
+            "name": "ፍቅሩ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p431",
+          "name": "ጌታቸው",
+          "children": [
+           {
+            "id": "p432",
+            "name": "ዓንዱአለም",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p433",
+        "name": "ወ/ሮ ወርቅነሽ",
+        "children": []
+       },
+       {
+        "id": "p434",
+        "name": "ሞላ ሊባቦ",
+        "children": [
+         {
+          "id": "p435",
+          "name": "ኢሊያስ",
+          "children": [
+           {
+            "id": "p436",
+            "name": "ፊሾን",
+            "children": []
+           },
+           {
+            "id": "p437",
+            "name": "ካሌብ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p438",
+          "name": "ፍሬሕይወት",
+          "children": []
+         },
+         {
+          "id": "p439",
+          "name": "ዮዲት",
+          "children": []
+         },
+         {
+          "id": "p440",
+          "name": "በለጡ",
+          "children": []
+         },
+         {
+          "id": "p441",
+          "name": "ዳዊት",
+          "children": []
+         },
+         {
+          "id": "p442",
+          "name": "ወ/ሮ ቆንጂት",
+          "children": [
+           {
+            "id": "p443",
+            "name": "ቅዱስ",
+            "children": []
+           },
+           {
+            "id": "p444",
+            "name": "ኃይለየሱስ",
+            "children": []
+           },
+           {
+            "id": "p445",
+            "name": "ዳግም",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p446",
+          "name": "ቴዎድሮስ",
+          "children": [
+           {
+            "id": "p447",
+            "name": "ክርስቲያን",
+            "children": []
+           },
+           {
+            "id": "p448",
+            "name": "ቢታንያ",
+            "children": []
+           },
+           {
+            "id": "p449",
+            "name": "አቢያ",
+            "uncertain_reading": true,
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p450",
+          "name": "እንደሻው",
+          "children": [
+           {
+            "id": "p451",
+            "name": "ምህረት",
+            "children": []
+           },
+           {
+            "id": "p452",
+            "name": "አብ",
+            "children": []
+           },
+           {
+            "id": "p453",
+            "name": "ሚሚ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p454",
+          "name": "ዘነበች",
+          "children": [
+           {
+            "id": "p455",
+            "name": "ሚኪያስ",
+            "children": []
+           },
+           {
+            "id": "p456",
+            "name": "ዮሐንስ",
+            "children": []
+           },
+           {
+            "id": "p457",
+            "name": "ክፍሌ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p458",
+          "name": "ወ/ሮ ታየች",
+          "children": [
+           {
+            "id": "p459",
+            "name": "ሼሪ",
+            "children": []
+           },
+           {
+            "id": "p460",
+            "name": "ሰሎሞን",
+            "children": []
+           },
+           {
+            "id": "p461",
+            "name": "አብርሃም",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p462",
+    "name": "ሁሉቃ",
+    "children": [
+     {
+      "id": "p463",
+      "name": "ወ/ሮ ሸዋ",
+      "children": [
+       {
+        "id": "p464",
+        "name": "አቶ ቢርመጂ ወ/ሚ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p465",
+          "name": "ወ/ሮ ሠናይት",
+          "children": [
+           {
+            "id": "p466",
+            "name": "አናኑ በቀለ",
+            "uncertain_reading": true,
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p467",
+          "name": "ተስፋዬ",
+          "children": [
+           {
+            "id": "p468",
+            "name": "ኤርሚያስ",
+            "children": []
+           },
+           {
+            "id": "p469",
+            "name": "ቅዱስ",
+            "children": []
+           },
+           {
+            "id": "p470",
+            "name": "ሜሮን",
+            "children": []
+           },
+           {
+            "id": "p471",
+            "name": "የሺእመቤት",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p472",
+        "name": "አቶ ቱፋር ወ/ሚ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p473",
+          "name": "ምንተስኖት",
+          "children": []
+         },
+         {
+          "id": "p474",
+          "name": "ወ/ሮ መርሻ",
+          "children": [
+           {
+            "id": "p475",
+            "name": "ሄለን",
+            "children": []
+           },
+           {
+            "id": "p476",
+            "name": "ብሌን",
+            "children": []
+           },
+           {
+            "id": "p477",
+            "name": "ሊዲያ",
+            "children": []
+           },
+           {
+            "id": "p478",
+            "name": "መሐተም",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p479",
+            "name": "አወል",
+            "note": "may belong to ምንተስኖት; the box sits on the boundary",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p480",
+          "name": "ወ/ሮ ፍቅርተ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p481",
+        "name": "ወ/ሮ ደማ ወ/ሚ",
+        "children": [
+         {
+          "id": "p482",
+          "name": "ግርማ",
+          "children": []
+         },
+         {
+          "id": "p483",
+          "name": "አረጋሃኝ",
+          "children": []
+         },
+         {
+          "id": "p484",
+          "name": "አየለ",
+          "children": []
+         },
+         {
+          "id": "p485",
+          "name": "ዳርቤ",
+          "children": []
+         },
+         {
+          "id": "p486",
+          "name": "መንግሥቱ",
+          "children": []
+         },
+         {
+          "id": "p487",
+          "name": "አስግድ",
+          "children": []
+         },
+         {
+          "id": "p488",
+          "name": "መልካሙ",
+          "uncertain_reading": true,
+          "note": "the last name runs into a line on the chart",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p489",
+        "name": "ወ/ሮ ብዙነሽ ወ/ሚ",
+        "children": [
+         {
+          "id": "p490",
+          "name": "አርጂናል",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p491",
+          "name": "ምንትዋብ",
+          "children": []
+         },
+         {
+          "id": "p492",
+          "name": "እታገኘሁ",
+          "children": []
+         },
+         {
+          "id": "p493",
+          "name": "ራሄል",
+          "children": []
+         },
+         {
+          "id": "p494",
+          "name": "እስከዳር",
+          "children": []
+         },
+         {
+          "id": "p495",
+          "name": "የውብዳር",
+          "children": []
+         },
+         {
+          "id": "p496",
+          "name": "ፋሲካ",
+          "children": []
+         },
+         {
+          "id": "p497",
+          "name": "መኪሪያ",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p498",
+        "name": "ወ/ሮ ፍታል ወ/ሚ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p499",
+          "name": "አበባ ሶሬሳ",
+          "children": [
+           {
+            "id": "p500",
+            "name": "ገዛሃኝ",
+            "children": []
+           },
+           {
+            "id": "p501",
+            "name": "ሃብታሙ",
+            "children": []
+           },
+           {
+            "id": "p502",
+            "name": "አስናቀች",
+            "children": []
+           },
+           {
+            "id": "p503",
+            "name": "ቦጋለ",
+            "children": []
+           },
+           {
+            "id": "p504",
+            "name": "ሠላም",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p505",
+          "name": "አባይነሽ ታቦር",
+          "children": [
+           {
+            "id": "p506",
+            "name": "ገዙ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p507",
+            "name": "መኮንን",
+            "children": []
+           },
+           {
+            "id": "p508",
+            "name": "ውዴ",
+            "children": []
+           },
+           {
+            "id": "p509",
+            "name": "ሐብቴ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p510",
+          "name": "አሩሲ ታቦር",
+          "uncertain_reading": true,
+          "children": [
+           {
+            "id": "p511",
+            "name": "ሰጢ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p512",
+            "name": "ዘውዱ",
+            "children": []
+           },
+           {
+            "id": "p513",
+            "name": "ብርሃኔ",
+            "children": []
+           },
+           {
+            "id": "p514",
+            "name": "የኒላእሸት",
+            "children": []
+           },
+           {
+            "id": "p515",
+            "name": "ሽታዬ",
+            "children": []
+           },
+           {
+            "id": "p516",
+            "name": "አብዮት",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p517",
+      "name": "ማረኝ",
+      "children": [
+       {
+        "id": "p518",
+        "name": "ብርቱካን ማረኝ",
+        "children": []
+       },
+       {
+        "id": "p519",
+        "name": "ዳህሩ",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p520",
+        "name": "ዓለምጤና",
+        "uncertain_reading": true,
+        "children": []
+       },
+       {
+        "id": "p521",
+        "name": "ጌታቸው ማረኝ",
+        "children": [
+         {
+          "id": "p522",
+          "name": "ሚካኤል",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p523",
+        "name": "ወ/ሮ መኖር",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p524",
+          "name": "ኢያሱ",
+          "children": []
+         },
+         {
+          "id": "p525",
+          "name": "ሮቦት",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p526",
+          "name": "ሠገነት",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p527",
+        "name": "ወ/ሮ ፆሰው",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p528",
+          "name": "ልኡል",
+          "children": []
+         },
+         {
+          "id": "p529",
+          "name": "አዳዲያ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p530",
+          "name": "እስራኤል",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p531",
+        "name": "ወ/ሮ አድሀኑን",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p532",
+          "name": "ኢየሩሳሌም",
+          "children": []
+         },
+         {
+          "id": "p533",
+          "name": "ዘላለም",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p534",
+        "name": "ወ/ሮ ደስታ",
+        "children": [
+         {
+          "id": "p535",
+          "name": "አርኒ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p536",
+          "name": "አስናቁ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p537",
+          "name": "ደባጭ",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p538",
+        "name": "ወ/ሮ ሠልፏ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p539",
+          "name": "በረከት",
+          "children": []
+         },
+         {
+          "id": "p540",
+          "name": "ዮናስ",
+          "children": []
+         },
+         {
+          "id": "p541",
+          "name": "ዮሴፍ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p542",
+          "name": "ሙላዬ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p543",
+        "name": "ወ/ሮ አምሣለች",
+        "children": [
+         {
+          "id": "p544",
+          "name": "ውዴ ጌቱ",
+          "children": []
+         },
+         {
+          "id": "p545",
+          "name": "ታሪኩ ጌቱ",
+          "children": []
+         },
+         {
+          "id": "p546",
+          "name": "ማሪቱ ጌቱ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p547",
+        "name": "አቶ ወይንነህ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p548",
+          "name": "ወዴ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p549",
+          "name": "ኤርሚያ",
+          "children": []
+         },
+         {
+          "id": "p550",
+          "name": "ነፃነት",
+          "children": []
+         },
+         {
+          "id": "p551",
+          "name": "አቤኒያ",
+          "children": []
+         },
+         {
+          "id": "p552",
+          "name": "እጅግየሁ",
+          "children": []
+         },
+         {
+          "id": "p553",
+          "name": "መርከብ",
+          "children": []
+         },
+         {
+          "id": "p554",
+          "name": "ባይዘነጋም",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p555",
+        "name": "አቶ ተስፋ",
+        "children": [
+         {
+          "id": "p556",
+          "name": "ሠናይት",
+          "children": []
+         },
+         {
+          "id": "p557",
+          "name": "ኪሩቤል",
+          "children": []
+         },
+         {
+          "id": "p558",
+          "name": "ሡራፌል",
+          "children": []
+         },
+         {
+          "id": "p559",
+          "name": "ሚሚ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p560",
+        "name": "ወ/ሮ እህትአፈራሁ",
+        "children": [
+         {
+          "id": "p561",
+          "name": "ሥራው",
+          "children": []
+         },
+         {
+          "id": "p562",
+          "name": "ዳዊት",
+          "children": []
+         },
+         {
+          "id": "p563",
+          "name": "ትንሣኤ",
+          "children": []
+         },
+         {
+          "id": "p564",
+          "name": "ሚሚ",
+          "children": []
+         },
+         {
+          "id": "p565",
+          "name": "መቅደላዊት",
+          "children": []
+         },
+         {
+          "id": "p566",
+          "name": "እየሩሳሌም",
+          "note": "chart box: እየሩሳሌም, ኢሣያስ, ተመሥገን, ማስተዋል, አስቴር; the next-ring children belong to one of them",
+          "children": [
+           {
+            "id": "p567",
+            "name": "ናትናኤል ደረጀ",
+            "children": []
+           },
+           {
+            "id": "p568",
+            "name": "ናሆም ደረጀ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p569",
+          "name": "ኢሣያስ",
+          "children": []
+         },
+         {
+          "id": "p570",
+          "name": "ተመሥገን",
+          "children": []
+         },
+         {
+          "id": "p571",
+          "name": "ማስተዋል",
+          "children": []
+         },
+         {
+          "id": "p572",
+          "name": "አስቴር",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p573",
+        "name": "አቶ መንግሥቱ",
+        "children": [
+         {
+          "id": "p574",
+          "name": "ኤደን",
+          "children": []
+         },
+         {
+          "id": "p575",
+          "name": "አቤኔዘር",
+          "children": []
+         },
+         {
+          "id": "p576",
+          "name": "ዮናታን",
+          "children": []
+         },
+         {
+          "id": "p577",
+          "name": "አማኑኤል",
+          "children": []
+         },
+         {
+          "id": "p578",
+          "name": "ሚልካ",
+          "children": []
+         },
+         {
+          "id": "p579",
+          "name": "ቤቢ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p580",
+        "name": "አቶ ዘርጋ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p581",
+          "name": "ነቢያት",
+          "children": []
+         },
+         {
+          "id": "p582",
+          "name": "ሙሉጌታ",
+          "children": []
+         },
+         {
+          "id": "p583",
+          "name": "መንበረ",
+          "children": []
+         },
+         {
+          "id": "p584",
+          "name": "ሃና",
+          "children": []
+         },
+         {
+          "id": "p585",
+          "name": "ሳሙኤል",
+          "children": []
+         },
+         {
+          "id": "p586",
+          "name": "ሂሩት",
+          "children": []
+         },
+         {
+          "id": "p587",
+          "name": "ሊዲያ",
+          "children": []
+         },
+         {
+          "id": "p588",
+          "name": "ኤልያስ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p589",
+        "name": "ወ/ሮ ብሩኬ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p590",
+          "name": "ኤፍራታ",
+          "note": "chart box: ኤፍራታ, ኤርምያስ; the next-ring children belong to one of them",
+          "children": [
+           {
+            "id": "p591",
+            "name": "ዮሐንስ ዘነበ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p592",
+            "name": "በጸሎት ዘነበ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p593",
+          "name": "ኤርምያስ",
+          "children": []
+         },
+         {
+          "id": "p594",
+          "name": "አለማየሁ",
+          "children": [
+           {
+            "id": "p595",
+            "name": "በረከት አለማየሁ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p596",
+          "name": "ጌቱ",
+          "children": []
+         },
+         {
+          "id": "p597",
+          "name": "ሲሳይ",
+          "children": []
+         },
+         {
+          "id": "p598",
+          "name": "ትዕግስት",
+          "children": []
+         },
+         {
+          "id": "p599",
+          "name": "ዳንኤል",
+          "children": []
+         },
+         {
+          "id": "p600",
+          "name": "ተስፋዬ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p601",
+        "name": "አቶ ፈለቀ",
+        "children": [
+         {
+          "id": "p602",
+          "name": "ጋጊ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p603",
+          "name": "አዲስ",
+          "children": []
+         },
+         {
+          "id": "p604",
+          "name": "ሲና",
+          "children": []
+         },
+         {
+          "id": "p605",
+          "name": "ኤርሞ",
+          "children": []
+         },
+         {
+          "id": "p606",
+          "name": "ሚሞ",
+          "children": []
+         },
+         {
+          "id": "p607",
+          "name": "ዮሴፍ",
+          "children": []
+         },
+         {
+          "id": "p608",
+          "name": "ሮዚ",
+          "children": []
+         },
+         {
+          "id": "p609",
+          "name": "ቢቢ",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p610",
+      "name": "ወ/ሮ እልፍነሽ ሁሉቃ",
+      "children": [
+       {
+        "id": "p611",
+        "name": "እታቱ",
+        "children": []
+       },
+       {
+        "id": "p612",
+        "name": "ሰሙ",
+        "children": []
+       },
+       {
+        "id": "p613",
+        "name": "ጌታቸው",
+        "children": []
+       },
+       {
+        "id": "p614",
+        "name": "በላይነሽ",
+        "children": []
+       },
+       {
+        "id": "p615",
+        "name": "አበበች ወርጌሣ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p616",
+          "name": "ፈለቀች",
+          "children": []
+         },
+         {
+          "id": "p617",
+          "name": "በላይነህ",
+          "children": []
+         },
+         {
+          "id": "p618",
+          "name": "አበራሽ",
+          "children": []
+         },
+         {
+          "id": "p619",
+          "name": "ደበበ",
+          "children": []
+         },
+         {
+          "id": "p620",
+          "name": "መሠሉ",
+          "children": []
+         },
+         {
+          "id": "p621",
+          "name": "ኃ/ሚካኤል አረዳ",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p622",
+      "name": "ወ/ሮ ብሪቱ",
+      "children": [
+       {
+        "id": "p623",
+        "name": "አቶ ተክለወልድ",
+        "children": [
+         {
+          "id": "p624",
+          "name": "መርሻ ተክለወልድ",
+          "children": [
+           {
+            "id": "p625",
+            "name": "ዘካርያስ",
+            "children": []
+           },
+           {
+            "id": "p626",
+            "name": "መዝሙር",
+            "children": []
+           },
+           {
+            "id": "p627",
+            "name": "ዳዊት",
+            "children": []
+           },
+           {
+            "id": "p628",
+            "name": "ታምራት",
+            "children": []
+           },
+           {
+            "id": "p629",
+            "name": "ቴዎድሮስ",
+            "children": []
+           },
+           {
+            "id": "p630",
+            "name": "ሃና",
+            "note": "chart box: ዘካርያስ, መዝሙር, ዳዊት, ታምራት, ሃና, ቴዎድሮስ; the next-ring children belong to one of them",
+            "children": [
+             {
+              "id": "p631",
+              "name": "ማቴዎስ",
+              "children": []
+             },
+             {
+              "id": "p632",
+              "name": "ሣራ",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p633",
+        "name": "አቶ ፀደቀ ፍሬሰንበት",
+        "children": [
+         {
+          "id": "p634",
+          "name": "ናርዶስ",
+          "children": []
+         },
+         {
+          "id": "p635",
+          "name": "ኤርሚያስ",
+          "children": []
+         },
+         {
+          "id": "p636",
+          "name": "ኦሊዲያ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p637",
+          "name": "መንግሥቱ",
+          "children": []
+         },
+         {
+          "id": "p638",
+          "name": "ዮናስ",
+          "children": []
+         },
+         {
+          "id": "p639",
+          "name": "ዮሴፍ",
+          "children": []
+         },
+         {
+          "id": "p640",
+          "name": "ያሬድ",
+          "children": []
+         },
+         {
+          "id": "p641",
+          "name": "ሙሉጌታ",
+          "children": [
+           {
+            "id": "p642",
+            "name": "እያሱ",
+            "children": []
+           },
+           {
+            "id": "p643",
+            "name": "አሮን",
+            "children": []
+           },
+           {
+            "id": "p644",
+            "name": "አንፆኪያ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p645",
+          "name": "ወ/ሮ መስከረም",
+          "children": [
+           {
+            "id": "p646",
+            "name": "ሣሮን ተስፋዬ",
+            "children": []
+           },
+           {
+            "id": "p647",
+            "name": "ናሆም ተስፋዬ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p648",
+        "name": "አቶ ከበደ ፍሬሰንበት",
+        "children": [
+         {
+          "id": "p649",
+          "name": "ኢሳያስ",
+          "children": [
+           {
+            "id": "p650",
+            "name": "ኢድምያስ ኢሣያስ",
+            "uncertain_reading": true,
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p651",
+          "name": "እሌኒ",
+          "children": []
+         },
+         {
+          "id": "p652",
+          "name": "ዮናስ",
+          "children": []
+         },
+         {
+          "id": "p653",
+          "name": "ታዬ",
+          "children": [
+           {
+            "id": "p654",
+            "name": "የምስራች",
+            "children": []
+           },
+           {
+            "id": "p655",
+            "name": "ቤተልሔም",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p656",
+          "name": "ወ/ሮ የሩቅ ምሥራቅ",
+          "children": [
+           {
+            "id": "p657",
+            "name": "ሀናቤል መንግሥቱ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p658",
+        "name": "ወ/ሮ አሰገደች ለጩብ",
+        "uncertain_reading": true,
+        "children": [
+         {
+          "id": "p659",
+          "name": "ወ/ሮ አቻምየለሽ ተክሌ",
+          "children": [
+           {
+            "id": "p660",
+            "name": "አያሌው",
+            "children": []
+           },
+           {
+            "id": "p661",
+            "name": "ምሀረት",
+            "children": []
+           },
+           {
+            "id": "p662",
+            "name": "ቸርነት",
+            "children": []
+           },
+           {
+            "id": "p663",
+            "name": "መሠረት",
+            "children": []
+           },
+           {
+            "id": "p664",
+            "name": "መላት",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p665",
+          "name": "ወ/ሮ ገዛሽኝ ተክሌ",
+          "children": [
+           {
+            "id": "p666",
+            "name": "አብዩ",
+            "children": []
+           },
+           {
+            "id": "p667",
+            "name": "ኢሣያስ",
+            "children": []
+           },
+           {
+            "id": "p668",
+            "name": "ስምኦን",
+            "children": []
+           },
+           {
+            "id": "p669",
+            "name": "ኤርሚያ",
+            "children": []
+           },
+           {
+            "id": "p670",
+            "name": "ይደነቁ",
+            "children": []
+           },
+           {
+            "id": "p671",
+            "name": "አድማሱ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p672",
+          "name": "ወ/ሮ ጉርፍነሽ ተክሌ",
+          "children": [
+           {
+            "id": "p673",
+            "name": "መስፍን",
+            "children": []
+           },
+           {
+            "id": "p674",
+            "name": "ምንተስኖት",
+            "children": []
+           },
+           {
+            "id": "p675",
+            "name": "በረከት",
+            "children": []
+           },
+           {
+            "id": "p676",
+            "name": "ልኪ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p677",
+            "name": "ፀጋ",
+            "children": []
+           },
+           {
+            "id": "p678",
+            "name": "ትዕግሥት",
+            "children": []
+           },
+           {
+            "id": "p679",
+            "name": "ድርሣን",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p680",
+            "name": "ኃይሉ",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p681",
+      "name": "ወ/ሮ ሙሉነሽ",
+      "children": [
+       {
+        "id": "p682",
+        "name": "ወ/ሮ በለጡ ደሜ",
+        "children": [
+         {
+          "id": "p683",
+          "name": "ዮናስ አሰፋ",
+          "note": "sits under በለጡ on the chart, but the surname suggests አሰፋ ደሜ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p684",
+        "name": "አሰፋ ደሜ",
+        "children": [
+         {
+          "id": "p685",
+          "name": "ዓንዱዓለም",
+          "children": []
+         },
+         {
+          "id": "p686",
+          "name": "አባይነህ",
+          "children": []
+         },
+         {
+          "id": "p687",
+          "name": "ካሣች",
+          "children": []
+         },
+         {
+          "id": "p688",
+          "name": "ወሠን",
+          "children": []
+         },
+         {
+          "id": "p689",
+          "name": "ዮናስ",
+          "children": []
+         },
+         {
+          "id": "p690",
+          "name": "ያለሽ",
+          "children": []
+         },
+         {
+          "id": "p691",
+          "name": "ወርቁ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p692",
+        "name": "ብርሃኑ ደሜ",
+        "children": [
+         {
+          "id": "p693",
+          "name": "ቅድስት",
+          "children": []
+         },
+         {
+          "id": "p694",
+          "name": "ትዕግሥት",
+          "children": []
+         },
+         {
+          "id": "p695",
+          "name": "ኢሣያስ",
+          "children": []
+         },
+         {
+          "id": "p696",
+          "name": "አስቴር",
+          "children": []
+         },
+         {
+          "id": "p697",
+          "name": "ስምረት",
+          "children": []
+         },
+         {
+          "id": "p698",
+          "name": "ረድኤት",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p699",
+        "name": "ወ/ሮ ብርቄ ደሜ",
+        "children": [
+         {
+          "id": "p700",
+          "name": "ብርሃን",
+          "children": []
+         },
+         {
+          "id": "p701",
+          "name": "ፀጋ",
+          "children": []
+         },
+         {
+          "id": "p702",
+          "name": "ዳዊት",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p703",
+        "name": "ወ/ሮ መሰሉ ደሜ",
+        "children": [
+         {
+          "id": "p704",
+          "name": "ቢንያም",
+          "children": []
+         },
+         {
+          "id": "p705",
+          "name": "ሜላት",
+          "children": []
+         },
+         {
+          "id": "p706",
+          "name": "ሕሊና",
+          "children": []
+         },
+         {
+          "id": "p707",
+          "name": "ሚጢ",
+          "children": []
+         },
+         {
+          "id": "p708",
+          "name": "ጌታቸው",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p709",
+        "name": "ወ/ሮ ድርቤ ደሜ",
+        "children": [
+         {
+          "id": "p710",
+          "name": "ዝናሽ ፈቀደ",
+          "children": []
+         },
+         {
+          "id": "p711",
+          "name": "ኤሊያስ ስማኝ",
+          "uncertain_reading": true,
+          "children": []
+         },
+         {
+          "id": "p712",
+          "name": "ሠገነት ፈቀደ",
+          "children": [
+           {
+            "id": "p713",
+            "name": "አቤል ሙሉጌታ",
+            "children": []
+           },
+           {
+            "id": "p714",
+            "name": "ረድኤት ሙሉጌታ",
+            "children": []
+           },
+           {
+            "id": "p715",
+            "name": "ኤሊያስ ሙሉጌታ",
+            "children": []
+           },
+           {
+            "id": "p716",
+            "name": "ሄኖክ ሙሉጌታ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p717",
+          "name": "ዮሴፍ",
+          "children": []
+         },
+         {
+          "id": "p718",
+          "name": "ኤልሣ",
+          "children": []
+         },
+         {
+          "id": "p719",
+          "name": "አዲስ",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p720",
+        "name": "አቶ ግርማ ደሜ",
+        "children": [
+         {
+          "id": "p721",
+          "name": "አብርሃም",
+          "children": [
+           {
+            "id": "p722",
+            "name": "ኢያሱ",
+            "children": []
+           },
+           {
+            "id": "p723",
+            "name": "ቤተልሄም",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p724",
+          "name": "ዳግም",
+          "children": [
+           {
+            "id": "p725",
+            "name": "ሙሴ",
+            "children": []
+           },
+           {
+            "id": "p726",
+            "name": "ሣሙኤል",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "p727",
+        "name": "አቶ አዳነ ደሜ",
+        "children": [
+         {
+          "id": "p728",
+          "name": "ውለታው",
+          "children": []
+         },
+         {
+          "id": "p729",
+          "name": "ፍቅር",
+          "children": []
+         },
+         {
+          "id": "p730",
+          "name": "ትንሣኤ",
+          "children": []
+         },
+         {
+          "id": "p731",
+          "name": "ሲያልፍ",
+          "children": []
+         },
+         {
+          "id": "p732",
+          "name": "ሳይዘነጋ",
+          "children": []
+         },
+         {
+          "id": "p733",
+          "name": "ወንጌል",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p734",
+        "name": "አቶ ሰሜ ደሜ",
+        "children": [
+         {
+          "id": "p735",
+          "name": "ሳምሶን",
+          "children": []
+         },
+         {
+          "id": "p736",
+          "name": "ዳዊት",
+          "children": []
+         },
+         {
+          "id": "p737",
+          "name": "መቅደላዊት",
+          "children": []
+         },
+         {
+          "id": "p738",
+          "name": "ኪያ",
+          "children": []
+         },
+         {
+          "id": "p739",
+          "name": "ታሪኩ",
+          "children": []
+         },
+         {
+          "id": "p740",
+          "name": "ሜላት",
+          "children": []
+         },
+         {
+          "id": "p741",
+          "name": "ወ/ሮ ገረመች",
+          "children": [
+           {
+            "id": "p742",
+            "name": "አየለ",
+            "children": []
+           },
+           {
+            "id": "p743",
+            "name": "በሱ",
+            "uncertain_reading": true,
+            "children": []
+           },
+           {
+            "id": "p744",
+            "name": "ፈቃድ",
+            "children": []
+           },
+           {
+            "id": "p745",
+            "name": "አርሜኒያ",
+            "children": []
+           },
+           {
+            "id": "p746",
+            "name": "ንጉሤ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p747",
+          "name": "ንጉስ",
+          "children": [
+           {
+            "id": "p748",
+            "name": "ያቤፅ",
+            "children": []
+           }
+          ]
+         },
+         {
+          "id": "p749",
+          "name": "ወርቁ",
+          "children": [
+           {
+            "id": "p750",
+            "name": "አማኑኤል",
+            "children": []
+           },
+           {
+            "id": "p751",
+            "name": "አሮን",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p752",
+      "name": "ወ/ሮ ጥሩነሽ ሁሉቃ",
+      "children": [
+       {
+        "id": "p753",
+        "name": "ባህርነሽ ማሩ",
+        "children": [
+         {
+          "id": "p754",
+          "name": "ዮናታን",
+          "children": []
+         },
+         {
+          "id": "p755",
+          "name": "ጆርዳን",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p756",
+        "name": "ዘሪሁን ማሩ",
+        "children": [
+         {
+          "id": "p757",
+          "name": "ወንድምአገኘሁ",
+          "children": []
+         },
+         {
+          "id": "p758",
+          "name": "ሣሙኤል",
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "p759",
+        "name": "ወ/ሮ በለጡ ማሩ",
+        "children": [
+         {
+          "id": "p760",
+          "name": "ቃልኪዳን",
+          "children": []
+         },
+         {
+          "id": "p761",
+          "name": "ሳምሶን",
+          "uncertain_reading": true,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p762",
+      "name": "ወ/ሮ ዘምዘም ሁሉቃ",
+      "children": [
+       {
+        "id": "p763",
+        "name": "አክሊሉ ኤልሣ",
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "p764",
+      "name": "አረዳ ፈሣሲ",
+      "uncertain_reading": true,
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ "subtitle": "The family of Abegaz Demeke"
+}
