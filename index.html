@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>የአበጋዝ ደመቀ ቤተሰብ · Family Tree</title>
+<meta name="description" content="The family tree of Abegaz Demeke (አበጋዝ ደመቀ)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" data-title>የአበጋዝ ደመቀ ቤተሰብ</a>
+    <nav class="nav"><a href="index.html" aria-current="page">Home</a><a href="tree.html">Family tree</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Family tree</div>
+    <h1 data-title>የአበጋዝ ደመቀ ቤተሰብ</h1>
+    <p class="sub" data-subtitle>The family of Abegaz Demeke</p>
+    <a class="scroll-cue" href="#about" aria-label="Scroll down"><span>Scroll down</span><span class="arrow"></span></a>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2>Our family, generation by generation</h2>
+      <p class="lead">This page keeps the family tree that was drawn by hand as a circle of names. It starts with <b data-root>አበጋዝ ደመቀ</b> and branches out through children, grandchildren and their families.</p>
+      <div class="stats">
+        <div class="stat"><b id="statPeople">–</b><span>names in the tree</span></div>
+        <div class="stat"><b id="statGens">–</b><span>generations</span></div>
+        <div class="stat"><b id="statBranches">–</b><span>main branches</span></div>
+      </div>
+      <div class="branches" id="branches"></div>
+    </div>
+  </section>
+
+  <section class="cta" id="open">
+    <a class="btn btn-primary" href="tree.html">Click here to see family tree</a>
+    <p>You can also search for any name and see their line back to the root.</p>
+  </section>
+</main>
+
+<footer class="footer">Family tree · Updates are made by the site admin</footer>
+
+<script src="js/common.js"></script>
+<script>
+(async () => {
+  try {
+    const data = await FT.load();
+    const idx = FT.index(data);
+    document.querySelectorAll('[data-title]').forEach(e => e.textContent = data.title || e.textContent);
+    document.querySelectorAll('[data-subtitle]').forEach(e => e.textContent = data.subtitle || '');
+    document.querySelectorAll('[data-root]').forEach(e => e.textContent = idx.root.name);
+    if (data.title) document.title = data.title + ' · Family Tree';
+    document.getElementById('statPeople').textContent = idx.total.toLocaleString();
+    document.getElementById('statGens').textContent = idx.maxDepth + 1;
+    document.getElementById('statBranches').textContent = idx.root.children.length;
+    document.getElementById('branches').innerHTML = idx.root.children.map((b, i) =>
+      `<a class="branch-card" style="--c:${FT.color(idx, i)};text-decoration:none;color:inherit" href="tree.html#${FT.esc(b.id)}">
+         <h3>${FT.esc(b.name)}</h3><p>${idx.size.get(b.id) - 1} descendants</p></a>`).join('');
+  } catch (e) { console.error(e); }
+})();
+</script>
+</body>
+</html>

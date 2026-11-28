@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin · Family tree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">Family tree · Admin</a>
+    <nav class="nav"><a href="index.html">Home</a><a href="tree.html">Family tree</a><a href="admin.html" aria-current="page">Admin</a></nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Sign-in -->
+  <section id="loginView" class="login panel" hidden>
+    <h2>Admin sign-in</h2>
+    <p class="small">Edits are saved straight to the GitHub repository that hosts this site, so you sign in with a GitHub access token. It stays in this browser only. See the README for how to create one.</p>
+    <label class="field"><span>GitHub owner (your username or organisation)</span><input id="ghOwner" autocomplete="off" placeholder="e.g. biruck"></label>
+    <label class="field"><span>Repository name</span><input id="ghRepo" autocomplete="off" placeholder="e.g. family-tree"></label>
+    <div class="row">
+      <label class="field" style="flex:1"><span>Branch</span><input id="ghBranch" value="main"></label>
+      <label class="field" style="flex:2"><span>Data file path</span><input id="ghPath" value="data/family_tree.json"></label>
+    </div>
+    <label class="field"><span>Access token</span><input id="ghToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <label class="check"><input type="checkbox" id="remember"> Remember me on this device</label>
+    <div id="loginMsg"></div>
+    <div class="row">
+      <button class="btn btn-primary" id="signIn">Sign in</button>
+      <button class="btn btn-ghost" id="offline" title="Edit without GitHub and download the file at the end">Edit offline</button>
+    </div>
+  </section>
+
+  <!-- Editor -->
+  <section id="editorView" hidden>
+    <div class="row" style="justify-content:space-between;align-items:center;padding-top:20px">
+      <div>
+        <h1 style="margin:0;font-size:1.5rem">Edit the family tree</h1>
+        <div class="small" id="modeText"></div>
+      </div>
+      <div class="row">
+        <button class="btn btn-ghost btn-small" id="download">Download JSON</button>
+        <label class="btn btn-ghost btn-small">Upload JSON<input type="file" id="upload" accept=".json,application/json" hidden></label>
+        <button class="btn btn-ghost btn-small" id="signOut">Sign out</button>
+      </div>
+    </div>
+    <div id="saveBar" class="banner info" hidden></div>
+    <div id="msg"></div>
+
+    <div class="admin-grid">
+      <div class="panel">
+        <div class="row" style="align-items:center;justify-content:space-between;margin-bottom:10px">
+          <h2 style="margin:0">All names</h2>
+          <div class="row">
+            <button class="btn btn-ghost btn-small" id="expandAll">Expand all</button>
+            <button class="btn btn-ghost btn-small" id="collapseAll">Collapse</button>
+          </div>
+        </div>
+        <label class="field"><span>Find a name</span><input id="filter" type="search" placeholder="Type to search…" autocomplete="off"></label>
+        <div id="filterResults" class="kids" style="margin:-4px 0 12px"></div>
+        <div class="admin-tree"><ul class="tree" id="atree"></ul></div>
+      </div>
+
+      <div class="panel sticky" id="editPanel">
+        <p class="small" id="noSel">Select a name on the left to edit it, add children, move it or delete it.</p>
+        <div id="selForm" hidden>
+          <div class="small" id="selPath"></div>
+          <h2 id="selName" style="margin:4px 0 14px;font-size:1.3rem"></h2>
+          <label class="field"><span>Name (as it should appear)</span><input id="fName"></label>
+          <label class="field"><span>English spelling (optional, helps search)</span><input id="fLatin" placeholder="e.g. Mulugeta"></label>
+          <label class="field"><span>Note (optional)</span><textarea id="fNote"></textarea></label>
+          <label class="check"><input type="checkbox" id="fUnc"> Uncertain reading (shows a dotted underline)</label>
+          <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+          <label class="field"><span>Add a child to this person</span>
+            <div class="row"><input id="newChild" placeholder="New name" style="flex:1"><button class="btn btn-primary btn-small" id="addChild">Add</button></div>
+          </label>
+          <div class="small" style="margin:-6px 0 12px">Tip: add several at once by separating names with commas.</div>
+          <div id="kidsOrder"></div>
+          <label class="field" id="moveField"><span>Move under a different parent</span>
+            <input id="moveQ" placeholder="Search the new parent…" autocomplete="off">
+            <div id="moveResults" class="kids"></div>
+          </label>
+          <button class="btn btn-danger btn-small" id="del">Delete this person</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:60px">
+      <h2>Site title</h2>
+      <div class="row">
+        <label class="field" style="flex:1;min-width:240px"><span>Title</span><input id="fTitle"></label>
+        <label class="field" style="flex:1;min-width:240px"><span>Subtitle</span><input id="fSubtitle"></label>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

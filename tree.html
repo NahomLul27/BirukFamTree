@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family tree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" data-title>የአበጋዝ ደመቀ ቤተሰብ</a>
+    <nav class="nav"><a href="index.html">Home</a><a href="tree.html" aria-current="page">Family tree</a></nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="toolbar">
+    <h1>Family tree</h1>
+    <p id="intro">Loading…</p>
+    <div class="search" role="search">
+      <span class="icon" aria-hidden="true"></span>
+      <input id="q" type="search" autocomplete="off" placeholder="Search a name, e.g. ሙሉጌታ" aria-label="Search a name" aria-controls="suggest" aria-expanded="false">
+      <button class="clear" id="clear" aria-label="Clear search">×</button>
+      <div class="suggest" id="suggest" role="listbox"></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+
+  <section class="lineage" id="lineage" hidden aria-live="polite"></section>
+
+  <div class="tree-wrap"><ul class="tree" id="tree"></ul></div>
+  <div class="more-bar" id="moreBar" hidden>
+    <p id="moreText"></p>
+    <button class="btn btn-primary" id="more">More</button>
+  </div>
+</main>
+
+<footer class="footer">Names marked with a dotted underline are uncertain readings from the original chart.</footer>
+
+<script src="js/common.js"></script>
+<script src="js/tree.js"></script>
+</body>
+</html>
